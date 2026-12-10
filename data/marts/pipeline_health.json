@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-08T23:36:10+00:00",
-  "run_url": "https://github.com/YassineMahjoub841/grid-carbon-pipeline/actions/runs/48188190506",
+  "generated_at_utc": "2026-12-10T03:11:03+00:00",
+  "run_url": "https://github.com/YassineMahjoub841/grid-carbon-pipeline/actions/runs/48462310715",
   "dbt_build": {
     "available": true,
-    "generated_at": "2026-12-08T23:36:07.721643Z",
-    "elapsed_seconds": 2.7,
+    "generated_at": "2026-12-10T03:11:00.958552Z",
+    "elapsed_seconds": 2.0,
     "counts": {
       "model:success": 13,
       "seed:success": 2,
@@ -17,15 +17,15 @@
     "sources": [
       {
         "source": "national_cons_def",
-        "status": "pass",
+        "status": "warn",
         "max_loaded_at": "2026-08-31T21:45:00+00:00",
-        "age_hours": 2377.9
+        "age_hours": 2405.4
       },
       {
         "source": "national_tr",
         "status": "pass",
-        "max_loaded_at": "2026-12-08T02:07:22.684073+00:00",
-        "age_hours": 21.5
+        "max_loaded_at": "2026-12-10T03:10:49.677830+00:00",
+        "age_hours": 0.0
       }
     ]
   },
@@ -45,9 +45,9 @@
       },
       {
         "data_status": "real_time",
-        "n_intervals": 4710,
+        "n_intervals": 4808,
         "first_interval_utc": "2026-08-31T22:00:00+00:00",
-        "last_interval_utc": "2026-12-08T01:30:00+00:00"
+        "last_interval_utc": "2026-12-10T02:30:00+00:00"
       }
     ],
     "latest_extraction_by_dataset": [
@@ -58,22 +58,22 @@
       },
       {
         "source_dataset": "eco2mix-national-tr",
-        "latest_extracted_at": "2026-12-08T02:07:22.684073+00:00",
-        "n_extractions": 22
+        "latest_extracted_at": "2026-12-10T03:10:49.677830+00:00",
+        "n_extractions": 23
       }
     ],
     "row_counts": [
       {
         "table_name": "int_eco2mix__slot_versions",
-        "n": 377310
+        "n": 382118
       },
       {
         "table_name": "fct_grid_interval",
-        "n": 261815
+        "n": 261913
       },
       {
         "table_name": "fct_generation_interval",
-        "n": 2094520
+        "n": 2095304
       },
       {
         "table_name": "mart_carbon_by_hour",
