@@ -1,0 +1,46 @@
+{
+  "dataset": "eco2mix-national-cons-def",
+  "file": "cons_def_recent.parquet",
+  "where": "date_heure >= date'2025-01-01T00:00:00Z'",
+  "rows": 64220,
+  "extracted_at": "2026-12-16T21:07:47.283255+00:00",
+  "sha256": "c76d6763dad86d09d4d19f0ab8faf26f4c991b0b1db1ae110d4128ba516d1679",
+  "fingerprint": [
+    {
+      "nature": "Données consolidées",
+      "n": 29184,
+      "first_utc": "2025-12-31T23:00:00+00:00",
+      "last_utc": "2026-10-31T22:45:00+00:00",
+      "sum_consommation": 723288059,
+      "sum_taux_co2": 261607,
+      "sum_ech_physiques": -156247616,
+      "sum_pompage": -13234194,
+      "sum_nucleaire": 599080254,
+      "sum_eolien": 79009603,
+      "sum_solaire": 75059003,
+      "sum_hydraulique": 92422925,
+      "sum_gaz": 28540648,
+      "sum_charbon": 766418,
+      "sum_fioul": 1362941,
+      "sum_bioenergies": 17576453
+    },
+    {
+      "nature": "Données définitives",
+      "n": 35036,
+      "first_utc": "2025-01-01T00:00:00+00:00",
+      "last_utc": "2025-12-31T22:45:00+00:00",
+      "sum_consommation": 887628850,
+      "sum_taux_co2": 303445,
+      "sum_ech_physiques": -186296580,
+      "sum_pompage": -16266015,
+      "sum_nucleaire": 745967298,
+      "sum_eolien": 99221057,
+      "sum_solaire": 65014706,
+      "sum_hydraulique": 123861795,
+      "sum_gaz": 32772983,
+      "sum_charbon": 1339926,
+      "sum_fioul": 1620877,
+      "sum_bioenergies": 21753648
+    }
+  ]
+}
