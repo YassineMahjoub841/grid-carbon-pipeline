@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-18T17:44:22+00:00",
-  "run_url": "https://github.com/YassineMahjoub841/grid-carbon-pipeline/actions/runs/50352586829",
+  "generated_at_utc": "2026-12-19T17:09:02+00:00",
+  "run_url": "https://github.com/YassineMahjoub841/grid-carbon-pipeline/actions/runs/50515302772",
   "dbt_build": {
     "available": true,
-    "generated_at": "2026-12-18T17:44:18.623159Z",
+    "generated_at": "2026-12-19T17:08:58.559825Z",
     "elapsed_seconds": 3.2,
     "counts": {
       "model:success": 13,
@@ -19,12 +19,12 @@
         "source": "national_cons_def",
         "status": "pass",
         "max_loaded_at": "2026-10-31T22:45:00+00:00",
-        "age_hours": 1147.0
+        "age_hours": 1170.4
       },
       {
         "source": "national_tr",
         "status": "pass",
-        "max_loaded_at": "2026-12-18T17:44:06.794033+00:00",
+        "max_loaded_at": "2026-12-19T17:08:45.590772+00:00",
         "age_hours": 0.0
       }
     ]
@@ -45,9 +45,9 @@
       },
       {
         "data_status": "real_time",
-        "n_intervals": 2293,
+        "n_intervals": 2340,
         "first_interval_utc": "2026-10-31T23:00:00+00:00",
-        "last_interval_utc": "2026-12-18T17:00:00+00:00"
+        "last_interval_utc": "2026-12-19T16:30:00+00:00"
       }
     ],
     "latest_extraction_by_dataset": [
@@ -58,22 +58,22 @@
       },
       {
         "source_dataset": "eco2mix-national-tr",
-        "latest_extracted_at": "2026-12-18T17:44:06.794033+00:00",
-        "n_extractions": 31
+        "latest_extracted_at": "2026-12-19T17:08:45.590772+00:00",
+        "n_extractions": 32
       }
     ],
     "row_counts": [
       {
         "table_name": "int_eco2mix__slot_versions",
-        "n": 448650
+        "n": 450990
       },
       {
         "table_name": "fct_grid_interval",
-        "n": 262326
+        "n": 262373
       },
       {
         "table_name": "fct_generation_interval",
-        "n": 2098608
+        "n": 2098984
       },
       {
         "table_name": "mart_carbon_by_hour",
