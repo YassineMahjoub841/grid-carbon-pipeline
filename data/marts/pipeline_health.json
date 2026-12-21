@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-19T17:09:02+00:00",
-  "run_url": "https://github.com/YassineMahjoub841/grid-carbon-pipeline/actions/runs/50515302772",
+  "generated_at_utc": "2026-12-21T21:06:42+00:00",
+  "run_url": "https://github.com/YassineMahjoub841/grid-carbon-pipeline/actions/runs/50899023009",
   "dbt_build": {
     "available": true,
-    "generated_at": "2026-12-19T17:08:58.559825Z",
-    "elapsed_seconds": 3.2,
+    "generated_at": "2026-12-21T21:06:38.863143Z",
+    "elapsed_seconds": 2.7,
     "counts": {
       "model:success": 13,
       "seed:success": 2,
@@ -19,12 +19,12 @@
         "source": "national_cons_def",
         "status": "pass",
         "max_loaded_at": "2026-10-31T22:45:00+00:00",
-        "age_hours": 1170.4
+        "age_hours": 1222.4
       },
       {
         "source": "national_tr",
         "status": "pass",
-        "max_loaded_at": "2026-12-19T17:08:45.590772+00:00",
+        "max_loaded_at": "2026-12-21T21:06:27.225192+00:00",
         "age_hours": 0.0
       }
     ]
@@ -45,9 +45,9 @@
       },
       {
         "data_status": "real_time",
-        "n_intervals": 2340,
+        "n_intervals": 2444,
         "first_interval_utc": "2026-10-31T23:00:00+00:00",
-        "last_interval_utc": "2026-12-19T16:30:00+00:00"
+        "last_interval_utc": "2026-12-21T20:30:00+00:00"
       }
     ],
     "latest_extraction_by_dataset": [
@@ -58,22 +58,22 @@
       },
       {
         "source_dataset": "eco2mix-national-tr",
-        "latest_extracted_at": "2026-12-19T17:08:45.590772+00:00",
-        "n_extractions": 32
+        "latest_extracted_at": "2026-12-21T21:06:27.225192+00:00",
+        "n_extractions": 34
       }
     ],
     "row_counts": [
       {
         "table_name": "int_eco2mix__slot_versions",
-        "n": 450990
+        "n": 455821
       },
       {
         "table_name": "fct_grid_interval",
-        "n": 262373
+        "n": 262477
       },
       {
         "table_name": "fct_generation_interval",
-        "n": 2098984
+        "n": 2099816
       },
       {
         "table_name": "mart_carbon_by_hour",
