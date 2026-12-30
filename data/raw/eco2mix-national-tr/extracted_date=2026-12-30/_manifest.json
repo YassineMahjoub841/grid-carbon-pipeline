@@ -1,0 +1,8 @@
+{
+  "dataset": "eco2mix-national-tr",
+  "file": "tr.parquet",
+  "where": "",
+  "rows": 5856,
+  "extracted_at": "2026-12-30T23:48:14.323394+00:00",
+  "sha256": "e6d28805ea2cb10a1f53cb1660ca70053cb2521886ab6a7ea7f1b3bef0792918"
+}
