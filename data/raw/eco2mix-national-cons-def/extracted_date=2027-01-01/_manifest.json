@@ -1,0 +1,28 @@
+{
+  "dataset": "eco2mix-national-cons-def",
+  "file": "cons_def_recent.parquet",
+  "where": "date_heure >= date'2026-01-01T00:00:00Z'",
+  "rows": 29180,
+  "extracted_at": "2027-01-01T19:55:38.498809+00:00",
+  "sha256": "600820e9ba9cc15f236b89f131b66c842967eeb87964c85a30bd0b0bc5a1a98d",
+  "fingerprint": [
+    {
+      "nature": "Données consolidées",
+      "n": 29180,
+      "first_utc": "2026-01-01T00:00:00+00:00",
+      "last_utc": "2026-10-31T22:45:00+00:00",
+      "sum_consommation": 723217164,
+      "sum_taux_co2": 261585,
+      "sum_ech_physiques": -156249394,
+      "sum_pompage": -13234097,
+      "sum_nucleaire": 599025192,
+      "sum_eolien": 79005940,
+      "sum_solaire": 75059003,
+      "sum_hydraulique": 92416518,
+      "sum_gaz": 28537787,
+      "sum_charbon": 766354,
+      "sum_fioul": 1362889,
+      "sum_bioenergies": 17575239
+    }
+  ]
+}
